@@ -1,0 +1,6 @@
+torch
+torchvision
+torchattacks
+numpy
+matplotlib
+jupyter
